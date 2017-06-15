@@ -32,6 +32,6 @@ As per the logic it will let user 10 turns to guess the number correctly and at 
 If the number is guessed by user he would get 10 points, else with each additional round the score will be deducted by 1.
 Here are screenshots of the output:
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab1/Documentation/RandomNumberGuess-Result1.PNG)
-![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab1/Documentation/RandomNumberGuess-Result2.PNG)![]
+![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab1/Documentation/RandomNumberGuess-Result2.PNG)
 When the user runs out of all the turns:
-(https://github.com/EshaMayuri/Python-Programming/blob/master/Lab1/Documentation/RandomNumberGuess-Result3.PNG)
+![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab1/Documentation/RandomNumberGuess-Result3.PNG)
