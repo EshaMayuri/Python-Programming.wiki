@@ -34,6 +34,6 @@ OR
 
 **Task 4:**
 **Write a Python program to create a symmetric difference.**
-![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task4-program.PNG)
-![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task4-output.PNG)
-![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task4-output1.PNG)
+![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task4Program.PNG)
+![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task4-output-1.PNG)
+![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task4-output-2.PNG)
