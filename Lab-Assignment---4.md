@@ -19,7 +19,7 @@ Below is the screenshot of ordering the elements of dictionary:
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task1.output.PNG)
 
 **Task 2:**
-**Write a function to replace dictionary values with their sum.Use a list which contains three dictionaries. For example [{},{},{}]. Then sum the values of the dictionaries if they are integer.For more explanations:**
+**Write a function to replace dictionary values with their sum.Use a list which contains three dictionaries. For example [{},{},{}]. Then sum the values of the dictionaries if they are integer.**
 
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab4/Documentation/task2-program.PNG)
 OR
