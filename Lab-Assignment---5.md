@@ -33,3 +33,7 @@ https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Source/tic-tac
 
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Documentation/Task3-1.png)
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Documentation/Task3-2.png)
+
+(OR)
+Just using the arrays
+![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Documentation/Task3-3.PNG)
