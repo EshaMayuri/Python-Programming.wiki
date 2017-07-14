@@ -29,7 +29,7 @@ Implemented all the requirements specified for the task and below are the screen
 https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Source/tic-tac-toe.py
 
 **Task 3:**
-**Using Numpyimplement game of life for random matrix of size 10*10. Your python source code should show calculations for birth , survive and death as given in rules below.**
+**Using Numpyimplement game of life for random matrix of size 10*10.**
 
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Documentation/Task3-1.png)
 ![](https://github.com/EshaMayuri/Python-Programming/blob/master/Lab5/Documentation/Task3-2.png)
