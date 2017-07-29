@@ -15,7 +15,8 @@ _**Deadline: 07/29/2017**_
 The inputs will be taken from the user for gender, minimum length of name, Maximum length of name, markov order and number of names required. 
 They will be validated by transferring control to Input Validator class.
 Once the inputs are as required the control will be transferred to Name Generator class where the corresponding boy or girl names file will be accessed and occurrences of each alphabet will be calculated. 
-Then by randomly picking the characters we will be forming a valid name and displaying it to user.
+Then by randomly picking the characters we will be forming a name and validate it against the list of names from the file.
+Then display it to the user.
 
 **Individual classes and their functionalities are further explained.**
 
