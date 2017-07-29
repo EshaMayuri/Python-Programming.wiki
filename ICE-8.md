@@ -39,6 +39,8 @@ Passing all the inputs to name generator class i.e. NameGenerator.generateNewNam
 
 **NameGenerator.py:**
 
+This is class where the name is generated and displayed to the user
+
 _BuildMap:_ 
 This function accesses the file namesBoys.txt or namesGirls.txt based on the input provided by the user and fetches all the names. Then creates a dictionary with alphabets as keys and their occurrences in the fetched list based on the search filtering.
 
@@ -54,7 +56,7 @@ We will initially fetch the random characters one by one and form a name and che
 
 **InputValidator.py:**
 
-This class has a list of methods that validates the inputs received from the user. 
+This class has methods that validates the inputs received from the user. 
 
 _ValidateGender:_ Validates if the user has entered ‘g’ or ‘b’ for gender if not returns false.
 
