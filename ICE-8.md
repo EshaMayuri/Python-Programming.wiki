@@ -24,7 +24,9 @@ Then display it to the user.
 
 Importing a class Input validator so that calls can be made to this class.
 Importing a class Name Generator so that calls can be made to this class.
+
 Taking input from the user and validating the them by passing them to class ‘Input validator’.
+
 Steps performed in this class:
 1.	Taking input from user for gender of the baby and validating this input by passing this input to InputValidator.validateGender.
 2.	Taking input from user for minimum length of name and validating this input by passing it to InputValidator.validateMinimumLength.
